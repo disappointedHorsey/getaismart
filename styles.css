@@ -1,0 +1,144 @@
+:root{--ink:#14232f;--muted:#4a5b68;--bg:#fbfaf6;--card:#ffffff;--accent:#0f6b5c;--accent-dark:#0a4e43;--sun:#f2b544;--line:#e3e0d6;--radius:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+header.site{position:sticky;top:0;z-index:10;background:rgba(251,250,246,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:800;letter-spacing:-.01em;color:var(--ink);text-decoration:none;font-size:1.05rem}
+.brand span{color:var(--accent)}
+nav.top a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:.95rem}
+nav.top a.btn{color:#fff}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;font-size:1rem;transition:background .15s}
+.btn:hover{background:var(--accent-dark)}
+.btn.small{padding:9px 16px;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.hero{padding:72px 0 56px;background:linear-gradient(160deg,#e9f3ef 0%,var(--bg) 60%)}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--accent)}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.1;letter-spacing:-.02em;margin:.3em 0 .4em}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.2;letter-spacing:-.01em;margin:0 0 .6em}
+h3{font-size:1.15rem;margin:0 0 .3em}
+.lead{font-size:1.2rem;color:var(--muted);max-width:640px}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
+.hero .note{font-size:.9rem;color:var(--muted)}
+section{padding:64px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.stat b{display:block;font-size:2.2rem;color:var(--accent);line-height:1.1}
+.stat p{margin:.4em 0 0;font-size:.95rem;color:var(--muted)}
+sup a{text-decoration:none;font-size:.75em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.list{list-style:none;padding:0;margin:0}
+.list li{position:relative;padding:14px 0 14px 40px;border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+.list li::before{content:"";position:absolute;left:4px;top:20px;width:20px;height:20px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 6px #d8ece6}
+.core{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
+.core h3{color:var(--sun);font-size:1.3rem}
+.core p{color:#d9e2e8;margin:.4em 0 0}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--sun);font-weight:800;margin-bottom:10px}
+.step p{margin:0;font-size:.95rem;color:var(--muted)}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.who span{background:#e9f3ef;color:var(--accent-dark);padding:6px 14px;border-radius:999px;font-size:.9rem;font-weight:600}
+.quote{font-size:1.25rem;font-style:italic;border-left:4px solid var(--sun);padding-left:18px;margin:28px 0 0;color:var(--ink)}
+.about{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.about img{border-radius:var(--radius);box-shadow:0 10px 30px rgba(20,35,47,.15)}
+.about .sig{font-weight:700;margin-top:18px}
+.about .sig small{display:block;font-weight:400;color:var(--muted)}
+.price{background:var(--card);border:2px solid var(--accent);border-radius:20px;padding:36px;max-width:640px;margin:0 auto;text-align:center}
+.price .amt{font-size:3.4rem;font-weight:800;letter-spacing:-.02em;line-height:1}
+.price .amt small{font-size:1.1rem;font-weight:600;color:var(--muted)}
+.price ul{text-align:left;margin:22px 0}
+.scarcity{background:#fff7e6;border:1px solid #f3dca6;border-radius:10px;padding:12px 16px;font-size:.95rem;margin:18px 0}
+.placeholder{border:2px dashed #c9b98a;background:#fffbef;border-radius:var(--radius);padding:22px;color:#6b5a2b;font-size:.95rem}
+.placeholder b{display:block;color:#4d3f17;margin-bottom:4px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq details p{margin:.6em 0 0;color:var(--muted)}
+.final{background:var(--accent);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:#d8ece6}
+.final .btn{background:#fff;color:var(--accent-dark)}
+.final .btn:hover{background:var(--sun)}
+footer{padding:36px 0;font-size:.85rem;color:var(--muted)}
+footer .sources{margin-top:16px}
+footer ol{padding-left:18px}
+.legal h1{font-size:2.2rem}
+.legal h2{font-size:1.3rem;margin-top:1.6em}
+form.intake label{display:block;font-weight:600;margin:16px 0 6px}
+form.intake input,form.intake select,form.intake textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+form.intake .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+form.intake .check input{width:auto;margin-top:6px}
+@media (max-width:860px){
+ .stats{grid-template-columns:1fr}
+ .grid2,.about{grid-template-columns:1fr;gap:28px}
+ .about img{max-width:260px}
+ .steps{grid-template-columns:1fr 1fr}
+ nav.top a:not(.btn){display:none}
+ section{padding:48px 0}
+ .hero{padding:48px 0 40px}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.price{padding:26px 20px}.price .amt{font-size:2.8rem}}
+.btn{white-space:nowrap}
+@media (max-width:520px){.brand{font-size:.95rem;line-height:1.2}header.site .wrap{height:58px}.btn.small{padding:8px 14px;font-size:.85rem}.hero .btn{white-space:normal;text-align:center}}
+/* --- photo refresh 26/11/2026 --- */
+.hero.photo{position:relative;background:#1d2a22 url('images/berry-main-street.jpg') center/cover no-repeat;color:#fff;padding:110px 0 90px}
+.hero.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,30,24,.82) 0%,rgba(15,30,24,.55) 55%,rgba(15,30,24,.25) 100%)}
+.hero.photo .wrap{position:relative}
+.hero.photo .eyebrow{color:#f2d48a}
+.hero.photo h1{color:#fff;max-width:720px}
+.hero.photo .lead{color:#eef3ef}
+.hero.photo .note{color:#e3ebe6}
+.hero.photo .credit{position:absolute;right:12px;bottom:8px;font-size:.72rem;color:rgba(255,255,255,.75)}
+.hero.photo .credit a{color:rgba(255,255,255,.85)}
+.familiar{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.familiar li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:1.02rem}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.person{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.person img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.person p{margin:0;padding:12px 14px;font-weight:700;font-size:.98rem}
+.person p small{display:block;font-weight:400;color:var(--muted);font-size:.88rem;margin-top:2px}
+.illus{font-size:.82rem;color:var(--muted);margin-top:10px}
+.steps.photos .step{padding:0;overflow:hidden}
+.steps.photos .step img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.steps.photos .step .in{padding:18px 20px 22px}
+.steps.photos .step::before{margin:0 0 8px}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.jobs div{background:#e9f3ef;border-radius:12px;padding:16px 18px}
+.jobs b{display:block;margin-bottom:4px}
+.towns{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.towns figure{margin:0;position:relative;border-radius:12px;overflow:hidden}
+.towns img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.towns figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-weight:700}
+@media (max-width:860px){.people{grid-template-columns:1fr 1fr}.jobs{grid-template-columns:1fr}.towns{grid-template-columns:1fr 1fr}.familiar{grid-template-columns:1fr}.hero.photo{padding:70px 0 60px}}
+@media (max-width:520px){.hero.photo::before{background:rgba(15,30,24,.72)}}
+/* --- testimonials 26/11/2026 --- */
+.tbanner{position:relative;background:#1d2a22 url('images/berry-queen-street-2011.jpg') center/cover no-repeat;color:#fff;padding:90px 0 70px}
+.tbanner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,30,24,.82),rgba(15,30,24,.45))}
+.tbanner .wrap{position:relative}
+.tbanner .eyebrow{color:#f2d48a}
+.tbanner h1{color:#fff;margin-bottom:0}
+.tbanner .credit{position:absolute;right:12px;bottom:8px;font-size:.72rem;color:rgba(255,255,255,.75)}
+.tbanner .credit a{color:rgba(255,255,255,.85)}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tcard{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:var(--radius);padding:26px 28px}
+.tcard blockquote{margin:0;font-size:1.12rem;line-height:1.55;color:var(--ink)}
+.tcard figcaption{margin-top:14px;font-weight:700;color:var(--accent-dark)}
+@media (max-width:860px){.tgrid{grid-template-columns:1fr}.tbanner{padding:60px 0 50px}}
+/* --- enquiry form 01/12/2026 --- */
+form.enquiry{text-align:left;background:#fff;color:var(--ink);border-radius:var(--radius);padding:24px;margin-top:22px}
+form.enquiry label{display:block;font-weight:600;margin:14px 0 6px;color:var(--ink)}
+form.enquiry input,form.enquiry textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+form.enquiry .check{display:flex;gap:10px;align-items:flex-start;margin-top:16px}
+form.enquiry .check input{width:auto;margin-top:6px}
+form.enquiry .check label{margin:0;font-weight:400}
+form.enquiry a{color:var(--accent)}
+form.enquiry .btn{background:var(--accent);color:#fff}
+form.enquiry .btn:hover{background:var(--accent-dark)}
+/* --- photo crop 15/12/2026: keep the stall owner's face in the 4:3 frame --- */
+.steps.photos .step img[src$="people-market-vendor-phone.jpg"]{object-position:center 12%}
