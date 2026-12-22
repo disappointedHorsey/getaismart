@@ -170,3 +170,5 @@ footer{color:#6b6458}
 .urgency .stat{background:var(--sand)}
 #price .price{background:var(--sand)}
 @media (max-width:860px){.hero .note{max-width:none}.reassure{padding:52px 0}}
+/* --- 22/12/2026 5:47 PM: hay background behind the first worry --- */
+.familiar li:first-child{background:var(--sand);padding:24px 28px;border-radius:4px;margin-bottom:10px}
